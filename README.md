@@ -1,4 +1,18 @@
-# GetSkilled News Portal — Advanced PHP & MySQL Edition
+# GetSkilled News Portal 
+
+# GetSkilled News Portal 📰
+
+A dynamic news portal developed using PHP and MySQL.
+
+## 🌐 Live Website
+
+**[Visit GetSkilled News Portal](https://getskillednews.ct.ws/getskilled_news_portal/)**
+
+## Developer
+Pradeep K
+
+## Hosting
+InfinityFree
 
 A student project upgrade of the original front-end prototype. This version adds a PHP backend, MySQL database, admin authentication, and news CRUD (Create, Read, Update, Delete).
 
