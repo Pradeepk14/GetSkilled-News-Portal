@@ -8,6 +8,9 @@ A dynamic news portal developed using PHP and MySQL.
 
 **[Visit GetSkilled News Portal](https://getskillednews.ct.ws/getskilled_news_portal/)**
 
+https://getskillednews.ct.ws/getskilled_news_portal/
+
+
 ## Developer
 Pradeep K
 
